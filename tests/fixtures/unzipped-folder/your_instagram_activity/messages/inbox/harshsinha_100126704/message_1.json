@@ -1,0 +1,148 @@
+{
+ "participants": [
+  {
+   "name": "Harsh Sinha"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1721858199463,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1721857910563,
+   "share": {
+    "link": "https://www.instagram.com/reel/3vp0ndyt/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1721857883507,
+   "content": "call me when free"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1721850523891,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1721849156309,
+   "content": "can't stop laughing"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1721846348217,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1721846314601,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648048440897,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1648048064920,
+   "content": "dinner at 9?"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1648048044558,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648046254087,
+   "content": "reached home?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648046211246,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648046170387,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1648044492345,
+   "share": {
+    "link": "https://www.instagram.com/p/5du1ptfw/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648044317826,
+   "content": "dinner at 9?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648044302213,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648044238951,
+   "content": "match dekha? \u00f0\u009f\u008f\u008f"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1648044084878,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648043115183,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1648042673902,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1648040039320,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Harsh Sinha",
+   "timestamp_ms": 1608593886724,
+   "content": "match dekha? \u00f0\u009f\u008f\u008f"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1608591532882,
+   "content": "hahahaha",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Harsh Sinha"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1608591514593,
+   "content": "on my way"
+  }
+ ],
+ "title": "Harsh Sinha",
+ "is_still_participant": true,
+ "thread_path": "inbox/harshsinha_100126704",
+ "magic_words": []
+}

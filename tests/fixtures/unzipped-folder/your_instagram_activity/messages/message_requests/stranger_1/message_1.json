@@ -1,0 +1,18 @@
+{
+ "participants": [
+  {
+   "name": "Random Stranger"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Random Stranger",
+   "timestamp_ms": 1794657600000,
+   "content": "hi"
+  }
+ ],
+ "title": "Random Stranger"
+}

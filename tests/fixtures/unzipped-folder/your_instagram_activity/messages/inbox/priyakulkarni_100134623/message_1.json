@@ -1,0 +1,143 @@
+{
+ "participants": [
+  {
+   "name": "Priya Kulkarni"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729807447799,
+   "content": "omg yes"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1729806852712,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729806064919,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729806023364,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729805978186,
+   "content": "good night \u00f0\u009f\u008c\u0099"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1729805835445,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1729805772226,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729805681005,
+   "content": "bro \u00f0\u009f\u0092\u0080"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1729805641866,
+   "content": "same energy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1729805375914,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1729805346732,
+   "content": "kya scene hai aaj"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727747735763,
+   "content": "lol same"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727747689785,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727747575611,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727747492293,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727747453867,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727747393092,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727747355332,
+   "content": "can't stop laughing",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727746172680,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727746073576,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727744473406,
+   "content": "miss you yaar"
+  },
+  {
+   "sender_name": "Priya Kulkarni",
+   "timestamp_ms": 1727744017007,
+   "content": "Liked a message"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1727743212086,
+   "content": "on my way"
+  }
+ ],
+ "title": "Priya Kulkarni",
+ "is_still_participant": true,
+ "thread_path": "inbox/priyakulkarni_100134623",
+ "magic_words": []
+}

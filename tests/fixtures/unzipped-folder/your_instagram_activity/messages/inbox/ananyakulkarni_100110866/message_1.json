@@ -1,0 +1,174 @@
+{
+ "participants": [
+  {
+   "name": "Ananya Kulkarni"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1758232517210,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1758231961022,
+   "share": {
+    "link": "https://www.instagram.com/p/4sva9nge/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1711245528306,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1711242198706,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1661817676949,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1661815318988,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1642159878258,
+   "share": {
+    "link": "https://www.instagram.com/reel/c9d7stx6/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1642159196515,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1642158002673,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1642157956288,
+   "content": "miss you yaar"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1642155138177,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1642153306749,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629036529157,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1629032822130,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629030371610,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1629030118054,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629029684376,
+   "content": "omg yes"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1629028730108,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028448669,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028416861,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028369468,
+   "content": "this is so you \u00f0\u009f\u0098\u0082",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028312658,
+   "content": "on my way"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028279275,
+   "content": "miss you yaar",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028230483,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629028206525,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1629027523751,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Ananya Kulkarni",
+   "timestamp_ms": 1629025575643,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1629025575223,
+   "content": "ok fine"
+  }
+ ],
+ "title": "Ananya Kulkarni",
+ "is_still_participant": true,
+ "thread_path": "inbox/ananyakulkarni_100110866",
+ "magic_words": []
+}

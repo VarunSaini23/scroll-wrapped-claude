@@ -1,0 +1,150 @@
+{
+ "participants": [
+  {
+   "name": "Simran Pillai"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1783548220171,
+   "content": "5 min"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783547230258,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1783547099792,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783544888065,
+   "content": "call me when free"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783544853418,
+   "content": "miss you yaar"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783544844794,
+   "content": "same energy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783544833779,
+   "content": "pakka?"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1765308351061,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682884070404,
+   "content": "good night \u00f0\u009f\u008c\u0099"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682883962181,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682883943643,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682883733663,
+   "content": "dinner at 9?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682883708032,
+   "content": "\u00f0\u009f\u0098\u00ad\u00f0\u009f\u0098\u00ad\u00f0\u009f\u0098\u00ad"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682882787600,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682882787249,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682882754688,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682882681179,
+   "content": "5 min"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682882669981,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682881858309,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682881236556,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682880668124,
+   "content": "pakka?"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682880337777,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682879452868,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682879409273,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Simran Pillai",
+   "timestamp_ms": 1682879157760,
+   "share": {
+    "link": "https://www.instagram.com/reel/jlmblpx/",
+    "share_text": ""
+   },
+   "content": "Simran Pillai sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1682876057159,
+   "content": "movie tonight?"
+  }
+ ],
+ "title": "Simran Pillai",
+ "is_still_participant": true,
+ "thread_path": "inbox/simranpillai_15_100118785",
+ "magic_words": []
+}

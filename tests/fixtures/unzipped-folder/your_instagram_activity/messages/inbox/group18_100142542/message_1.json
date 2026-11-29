@@ -1,0 +1,158 @@
+{
+ "participants": [
+  {
+   "name": "Rohan Iyer"
+  },
+  {
+   "name": "Neel Sharma"
+  },
+  {
+   "name": "Rahul Menon"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783303542422,
+   "share": {
+    "link": "https://www.instagram.com/reel/8zmsh6hg/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783303498328,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Rohan Iyer",
+   "timestamp_ms": 1783299198784,
+   "share": {
+    "link": "https://www.instagram.com/reel/kko6859/",
+    "share_text": ""
+   },
+   "content": "Rohan Iyer sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783298864774,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Rohan Iyer",
+   "timestamp_ms": 1783294460238,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783293467800,
+   "content": "Liked a message"
+  },
+  {
+   "sender_name": "Neel Sharma",
+   "timestamp_ms": 1783291656903,
+   "share": {
+    "link": "https://www.instagram.com/reel/aed8x44f/",
+    "share_text": ""
+   },
+   "content": "Neel Sharma sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783290961776,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1783290935328,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710013747173,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710013702395,
+   "content": "ok fine"
+  },
+  {
+   "sender_name": "Rohan Iyer",
+   "timestamp_ms": 1710011142499,
+   "audio_files": [
+    {
+     "uri": "messages/inbox/group18_100142542/audio/1.mp4"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710006003394,
+   "share": {
+    "link": "https://www.instagram.com/reel/7wgtgecm/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710005949375,
+   "share": {
+    "link": "https://www.instagram.com/p/497nqlf8/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710005912549,
+   "content": "kya scene hai aaj"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710005898370,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Neel Sharma",
+   "timestamp_ms": 1710005711893,
+   "content": "movie tonight?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710002386241,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1687286321592,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Rohan Iyer",
+   "timestamp_ms": 1687286257197,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Rohan Iyer",
+   "timestamp_ms": 1687286252106,
+   "share": {
+    "link": "https://www.instagram.com/reel/8ttb57ce/",
+    "share_text": ""
+   },
+   "content": "Rohan Iyer sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1687284439405,
+   "content": "kal ka plan cancel?"
+  }
+ ],
+ "title": "College squad 18",
+ "is_still_participant": true,
+ "thread_path": "inbox/group18_100142542",
+ "magic_words": []
+}

@@ -1,0 +1,248 @@
+{
+ "participants": [
+  {
+   "name": "Aditya Bhatt"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1765834340433,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1765833356312,
+   "content": "lol same"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1756221483199,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1756221070586,
+   "share": {
+    "link": "https://www.instagram.com/p/271ep9ce/"
+   }
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1756221033346,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1756220981474,
+   "content": "movie tonight?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1756219735802,
+   "share": {
+    "link": "https://www.instagram.com/reel/8yaof85h/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1739766986576,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1739766943054,
+   "content": "5 min",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1739765913376,
+   "content": "call me when free",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aditya Bhatt"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1739765508116,
+   "content": "Liked a message"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1739765446121,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1739765416369,
+   "content": "movie tonight?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1739759876229,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1668314620974,
+   "share": {
+    "link": "https://www.instagram.com/p/7mwg9xje/"
+   }
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1668314597807,
+   "content": "reached home?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668311520188,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668311483399,
+   "audio_files": [
+    {
+     "uri": "messages/inbox/adityabhatt_100079190/audio/1.mp4"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1668311264132,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668305914636,
+   "share": {
+    "link": "https://www.instagram.com/p/6c3t5pjo/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668305884842,
+   "content": "pakka?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668305879057,
+   "content": "Liked a message"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1668305133483,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668302617330,
+   "content": "same energy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1668302608656,
+   "content": "kya scene hai aaj"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1668301867116,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1667959870422,
+   "content": "same energy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1667959847130,
+   "share": {
+    "link": "https://www.instagram.com/reel/786vv85t/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1667959802433,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1630386873655,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1630381936342,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1630381913343,
+   "share": {
+    "link": "https://www.instagram.com/reel/4t4aaiu/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1630381688320,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1630381675786,
+   "share": {
+    "link": "https://www.instagram.com/reel/8py6gact/",
+    "share_text": ""
+   },
+   "content": "Aditya Bhatt sent an attachment."
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1630381631774,
+   "content": "congrats yaar \u00f0\u009f\u008e\u0089"
+  },
+  {
+   "sender_name": "Aditya Bhatt",
+   "timestamp_ms": 1630381619042,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1630378765645,
+   "audio_files": [
+    {
+     "uri": "messages/inbox/adityabhatt_100079190/audio/1.mp4"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1630378760311,
+   "content": "match dekha? \u00f0\u009f\u008f\u008f"
+  }
+ ],
+ "title": "Aditya Bhatt",
+ "is_still_participant": true,
+ "thread_path": "inbox/adityabhatt_100079190",
+ "magic_words": []
+}

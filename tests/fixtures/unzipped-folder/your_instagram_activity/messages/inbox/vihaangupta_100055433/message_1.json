@@ -1,0 +1,327 @@
+{
+ "participants": [
+  {
+   "name": "Vihaan Gupta"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1782298083409,
+   "audio_files": [
+    {
+     "uri": "messages/inbox/vihaangupta_100055433/audio/1.mp4"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1782298068464,
+   "content": "omg yes"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1782298032395,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1782297987406,
+   "content": "\u00f0\u009f\u0098\u0082\u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1782297953909,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749223168800,
+   "content": "good night \u00f0\u009f\u008c\u0099",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Vihaan Gupta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1749223152798,
+   "content": "pakka?"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1749223102535,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1749223088738,
+   "content": "chai pe chalein? \u00e2\u0098\u0095",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749222581102,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749222547565,
+   "content": "on my way"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749222538032,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1749222202827,
+   "content": "call me when free"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749220867285,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749220830709,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1749220818730,
+   "content": "gm \u00e2\u0098\u0080\u00ef\u00b8\u008f"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1738945131608,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1738942761079,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1738942073911,
+   "share": {
+    "link": "https://www.instagram.com/reel/8zcm6ond/",
+    "share_text": ""
+   },
+   "content": "Vihaan Gupta sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1738941855941,
+   "photos": [
+    {
+     "uri": "messages/inbox/vihaangupta_100055433/photos/1.jpg",
+     "creation_timestamp": 1738941855
+    }
+   ]
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1738941783083,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611393839305,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611393782809,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611393747771,
+   "content": "can't stop laughing"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611393582507,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611393565659,
+   "photos": [
+    {
+     "uri": "messages/inbox/vihaangupta_100055433/photos/1.jpg",
+     "creation_timestamp": 1611393565
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611390116039,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611390061592,
+   "content": "hahahaha"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611390050224,
+   "content": "congrats yaar \u00f0\u009f\u008e\u0089"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611390004617,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611388907737,
+   "content": "5 min"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611388898932,
+   "content": "miss you yaar"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611388856363,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611385153486,
+   "content": "movie tonight?"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611384986968,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611381504683,
+   "share": {
+    "link": "https://www.instagram.com/reel/c3ebdexw/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611381491880,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611378503693,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1611378100902,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1611376572055,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1601334940354,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1601333844880,
+   "content": "gm \u00e2\u0098\u0080\u00ef\u00b8\u008f"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1601333784947,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1601333737028,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1601333551130,
+   "content": "ok fine"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1601333191687,
+   "content": "pakka?",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Vihaan Gupta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1598328992546,
+   "content": "same energy"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1598328955382,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1598323620811,
+   "content": "\u00f0\u009f\u0098\u00ad\u00f0\u009f\u0098\u00ad\u00f0\u009f\u0098\u00ad"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1598323558156,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Vihaan Gupta",
+   "timestamp_ms": 1580342639725,
+   "content": "ok fine",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Aarav Mehta"
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1580340357363,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1580340300259,
+   "content": "on my way"
+  }
+ ],
+ "title": "Vihaan Gupta",
+ "is_still_participant": true,
+ "thread_path": "inbox/vihaangupta_100055433",
+ "magic_words": []
+}

@@ -1,0 +1,36 @@
+{
+  "new": {
+    "owner": "Aarav Mehta",
+    "username": "aarav.fakeuser",
+    "messages": 1500,
+    "threads": 20,
+    "oneToOneThreads": 18,
+    "likes": 1500,
+    "followers": 84,
+    "following": 61,
+    "notBack": 9,
+    "advertisers": 24,
+    "uploaded": 8,
+    "topReelPartner": "Riya Verma",
+    "reelsToTopPartner": 0,
+    "comments": 46,
+    "saved": 74
+  },
+  "old": {
+    "owner": "Aarav Mehta",
+    "username": "aarav.fakeuser",
+    "messages": 1500,
+    "threads": 20,
+    "oneToOneThreads": 18,
+    "likes": 1500,
+    "followers": 84,
+    "following": 61,
+    "notBack": 9,
+    "advertisers": 24,
+    "uploaded": 8,
+    "topReelPartner": "Meera Pillai",
+    "reelsToTopPartner": 0,
+    "comments": 46,
+    "saved": 74
+  }
+}

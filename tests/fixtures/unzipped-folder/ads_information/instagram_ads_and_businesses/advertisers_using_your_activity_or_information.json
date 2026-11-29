@@ -1,0 +1,148 @@
+{
+ "ig_custom_audiences_all_types": [
+  {
+   "advertiser_name": "Fresh Brew Store",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": true
+  },
+  {
+   "advertiser_name": "Sunny Threads Pvt Ltd",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Sunny Craft Co.",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Blue Brew India",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Happy Studio Club",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Fresh Nest Club",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Sunny Mart Co.",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Swift Labs Co.",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Urban Labs Club",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Royal Gear Pvt Ltd",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Urban Threads Store",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Bright Leaf Collective",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": true
+  },
+  {
+   "advertiser_name": "Lucky Mart Express",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Quiet Brew Hub",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Urban Studio Hub",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Bold Loop Club",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Fresh Kitchen Store",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Little Loop Online",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Sunny Gear Co.",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Happy Labs & Sons",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Blue Mart Co.",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Bright Wheels Pvt Ltd",
+   "has_data_file_custom_audience": true,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  },
+  {
+   "advertiser_name": "Bright Kitchen Co.",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": true,
+   "has_in_person_store_visit": true
+  },
+  {
+   "advertiser_name": "Golden Studio Express",
+   "has_data_file_custom_audience": false,
+   "has_remarketing_custom_audience": false,
+   "has_in_person_store_visit": false
+  }
+ ]
+}

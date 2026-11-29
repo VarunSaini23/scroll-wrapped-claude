@@ -1,0 +1,374 @@
+{
+ "participants": [
+  {
+   "name": "Kunal Bose"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1788148702957,
+   "content": "congrats yaar \u00f0\u009f\u008e\u0089"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788147842104,
+   "share": {
+    "link": "https://www.instagram.com/reel/331f1cfg/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788147817018,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788147786531,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1788145312746,
+   "share": {
+    "link": "https://www.instagram.com/reel/4dkqpynu/",
+    "share_text": ""
+   },
+   "content": "Kunal Bose sent an attachment."
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1788145302238,
+   "content": "ok fine"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145288071,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1788145276998,
+   "content": "lol same"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145179707,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145118111,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145074687,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145069008,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145042015,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1788145012174,
+   "content": "bro \u00f0\u009f\u0092\u0080"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1788144826082,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1777653189940,
+   "share": {
+    "link": "https://www.instagram.com/reel/79jax3ab/",
+    "share_text": ""
+   },
+   "content": "Kunal Bose sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1777652226762,
+   "share": {
+    "link": "https://www.instagram.com/reel/6h8jckxf/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1777652205077,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1777652141263,
+   "share": {
+    "link": "https://www.instagram.com/reel/36x6erqw/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1777648439856,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1777648381455,
+   "content": "reached home?"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1777648332580,
+   "content": "kal ka plan cancel?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735163744344,
+   "photos": [
+    {
+     "uri": "messages/inbox/kunalbose_6_100047514/photos/1.jpg",
+     "creation_timestamp": 1735163744
+    }
+   ]
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735163696496,
+   "content": "can't stop laughing"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735163410216,
+   "content": "gm \u00e2\u0098\u0080\u00ef\u00b8\u008f"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735163360745,
+   "content": "screenshot bhej"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735162544275,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735162443697,
+   "content": "pakka?"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735162425707,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735162344881,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735159776048,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735158960917,
+   "content": "assignment done?"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735156696395,
+   "content": "this is so you \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735156553079,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735156546658,
+   "content": "screenshot bhej",
+   "reactions": [
+    {
+     "reaction": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+     "actor": "Kunal Bose"
+    }
+   ]
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735155413385,
+   "content": "brb"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735155392367,
+   "share": {
+    "link": "https://www.instagram.com/p/7sdbi3jq/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735154834399,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735154623117,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1735154560162,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1735154367240,
+   "content": "where are you??"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1710382578058,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1710380013310,
+   "share": {
+    "link": "https://www.instagram.com/reel/1l6az52/",
+    "share_text": ""
+   },
+   "content": "Kunal Bose sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1694530336503,
+   "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1694530317624,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1694527362054,
+   "content": "noooo"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1694527318060,
+   "content": "Liked a message"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1694527307700,
+   "content": "lol same"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1694525887321,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1694525870483,
+   "content": "bahut sahi \u00f0\u009f\u0091\u008c"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1694525810370,
+   "share": {
+    "link": "https://www.instagram.com/reel/7ag135it/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671389416118,
+   "content": "haha \u00f0\u009f\u0098\u0082"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671389352316,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671389302380,
+   "share": {
+    "link": "https://www.instagram.com/reel/2xpocshl/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671389289572,
+   "share": {
+    "link": "https://www.instagram.com/reel/8ulz0qh0/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671389281748,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1671387713791,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671387088496,
+   "audio_files": [
+    {
+     "uri": "messages/inbox/kunalbose_6_100047514/audio/1.mp4"
+    }
+   ]
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1671387035016,
+   "content": "wait what \u00f0\u009f\u0098\u00b3"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1671383584635,
+   "content": "ekdum mast \u00e2\u009c\u00a8"
+  },
+  {
+   "sender_name": "Kunal Bose",
+   "timestamp_ms": 1671383343949,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  }
+ ],
+ "title": "Kunal Bose",
+ "is_still_participant": true,
+ "thread_path": "inbox/kunalbose_6_100047514",
+ "magic_words": []
+}

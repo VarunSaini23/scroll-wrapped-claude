@@ -1,0 +1,146 @@
+{
+ "participants": [
+  {
+   "name": "Ishita Bose"
+  },
+  {
+   "name": "Aryan Sinha"
+  },
+  {
+   "name": "Parth Sharma"
+  },
+  {
+   "name": "Aarav Mehta"
+  }
+ ],
+ "messages": [
+  {
+   "sender_name": "Ishita Bose",
+   "timestamp_ms": 1695449932690,
+   "photos": [
+    {
+     "uri": "messages/inbox/group19_100150461/photos/1.jpg",
+     "creation_timestamp": 1695449932
+    }
+   ]
+  },
+  {
+   "sender_name": "Ishita Bose",
+   "timestamp_ms": 1695449901044,
+   "content": "kal milte hain"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695448865584,
+   "content": "ok \u00f0\u009f\u0091\u008d"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695448808675,
+   "content": "true"
+  },
+  {
+   "sender_name": "Aryan Sinha",
+   "timestamp_ms": 1695448037909,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Aryan Sinha",
+   "timestamp_ms": 1695447984742,
+   "content": "dinner at 9?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695444852612,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695444838090,
+   "share": {
+    "link": "https://www.instagram.com/reel/anijmpf/",
+    "share_text": ""
+   },
+   "content": "You sent an attachment."
+  },
+  {
+   "sender_name": "Parth Sharma",
+   "timestamp_ms": 1695444726629,
+   "share": {
+    "link": "https://www.instagram.com/reel/94bq4zk2/",
+    "share_text": ""
+   },
+   "content": "Parth Sharma sent an attachment."
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695443345438,
+   "content": "omg yes"
+  },
+  {
+   "sender_name": "Parth Sharma",
+   "timestamp_ms": 1695443344409,
+   "share": {
+    "link": "https://www.instagram.com/p/2btabnrg/"
+   }
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695443290511,
+   "content": "\u00e0\u00a4\u00ad\u00e0\u00a4\u00be\u00e0\u00a4\u0088 \u00e0\u00a4\u0095\u00e0\u00a5\u008d\u00e0\u00a4\u00af\u00e0\u00a4\u00be \u00e0\u00a4\u00b9\u00e0\u00a4\u00be\u00e0\u00a4\u00b2 \u00e0\u00a4\u00b9\u00e0\u00a5\u0088?"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695443235410,
+   "share": {
+    "link": "https://www.instagram.com/p/3g9wokmm/"
+   }
+  },
+  {
+   "sender_name": "Parth Sharma",
+   "timestamp_ms": 1695440838771,
+   "content": "biryani party this weekend \u00f0\u009f\u008d\u0097"
+  },
+  {
+   "sender_name": "Parth Sharma",
+   "timestamp_ms": 1695440820164,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1695438687904,
+   "content": "chai pe chalein? \u00e2\u0098\u0095"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1655677238895,
+   "content": "send me the notes pls"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1655677186993,
+   "content": "sorry was busy"
+  },
+  {
+   "sender_name": "Ishita Bose",
+   "timestamp_ms": 1655677058206,
+   "content": "trip plan karo"
+  },
+  {
+   "sender_name": "Aarav Mehta",
+   "timestamp_ms": 1655672304090,
+   "share": {
+    "link": "https://www.instagram.com/p/53wq9q5o/"
+   }
+  },
+  {
+   "sender_name": "Ishita Bose",
+   "timestamp_ms": 1655669064657,
+   "content": "can't stop laughing"
+  }
+ ],
+ "title": "Goa crew 19",
+ "is_still_participant": true,
+ "thread_path": "inbox/group19_100150461",
+ "magic_words": []
+}
