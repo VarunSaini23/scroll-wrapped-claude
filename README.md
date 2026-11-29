@@ -66,6 +66,12 @@ All data in the repo is generated. There is no real export, name or username.
 
 ## Deploy (Cloudflare Workers static assets)
 
+Link previews (WhatsApp, Instagram DMs) need the full site address. Put it in `.env.production.local` (git-ignored) first:
+
+```
+VITE_SITE_URL=https://your-domain.example
+```
+
 ```powershell
 npm run build
 npx wrangler deploy

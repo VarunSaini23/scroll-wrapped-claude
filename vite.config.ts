@@ -1,11 +1,16 @@
 /// <reference types="vitest" />
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
+    {
+      // Link previews need absolute addresses: set VITE_SITE_URL (see README, Deploy).
+      name: "site-url",
+      transformIndexHtml: (html: string) => html.replaceAll("%SITE_URL%", (loadEnv(mode, process.cwd(), "VITE_").VITE_SITE_URL ?? "").replace(/\/+$/, "")),
+    },
     VitePWA({
       registerType: "autoUpdate",
       injectRegister: "script",
@@ -35,4 +40,4 @@ export default defineConfig({
     environment: "node",
     testTimeout: 30000,
   },
-});
+}));

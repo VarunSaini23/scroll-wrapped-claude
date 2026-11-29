@@ -21,7 +21,8 @@ export const ShareCard = forwardRef<HTMLDivElement, { spec: CardSpec; angle: num
       <div className="foot">
         <span>{APP_NAME}</span>
         <span>
-          made by {CREATOR} · {SITE_URL}
+          made by {CREATOR}
+          {SITE_URL && ` · ${SITE_URL}`}
         </span>
       </div>
     </div>

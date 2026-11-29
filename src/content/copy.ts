@@ -2,7 +2,9 @@ import type { TypeId } from "../lib/personality";
 
 export const APP_NAME = "Scroll Wrapped";
 export const APP_SUBTITLE = "Your Instagram, unwrapped.";
-export const SITE_URL = "scroll-wrapped.workers.dev";
+const siteHost = ((import.meta as any).env?.VITE_SITE_URL ?? "").replace(/^https?:\/\//, "").replace(/\/+$/, "");
+/** Printed on share cards. Left out until there's a real domain, so a workers.dev account name never ends up on them. */
+export const SITE_URL: string = /\.workers\.dev$/i.test(siteHost) ? "" : siteHost;
 export const CREATOR = "@varunontech";
 
 type P = Record<string, string | number>;
