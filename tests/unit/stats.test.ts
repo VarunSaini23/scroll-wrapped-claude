@@ -86,6 +86,14 @@ describe("computations", () => {
     expect(nightPct(h)).toBeCloseTo(33.33, 1);
   });
 
+  it("the year grid caption stays inside the year shown", () => {
+    const at = (y: number, m: number, day: number) => new Date(y, m, day, 12).getTime();
+    const likes = [...Array.from({ length: 10 }, (_, i) => ({ user: "a", ts: at(2025, 1, 1 + i) })), ...Array.from({ length: 5 }, () => ({ user: "a", ts: at(2026, 5, 7) }))];
+    const s = computeStats({ ...emptyData(), likes });
+    expect(s.heatYear).toBe(2025);
+    expect(s.busiest!.date).toBe("2026-06-07");
+    expect(s.busiestInYear!.date.slice(0, 4)).toBe("2025");
+  });
   it("busiest day", () => {
     const d = daily([T0, T0 + H, T0 + 86400000]);
     expect(busiestDay(d)).toEqual({ date: "2025-01-06", count: 2 });

@@ -165,3 +165,39 @@ describe("fixture exports", () => {
     await expect(parseZips("corrupted.zip")).rejects.toThrow(/Could not open/);
   });
 });
+
+describe("newer label_values layout", () => {
+  const owner = (u: string) => ({ title: "Owner", dict: [{ title: "", dict: [{ label: "URL", value: "" }, { label: "Name", value: "Some One" }, { label: "Username", value: u }] }] });
+  const item = (u: string) => ({ timestamp: 1750000000, media: [], label_values: [{ label: "URL", value: "https://www.instagram.com/p/ABC/", href: "https://www.instagram.com/p/ABC/" }, owner(u)], fbid: "1" });
+  it("reads the nested owner for likes, saves, comments and viewed videos", () => {
+    const b = new ExportBuilder();
+    b.add("likedPosts", [item("some.one")]);
+    b.add("saved", [item("saver")]);
+    b.add("videosWatched", [item("creator")]);
+    b.add("comments", [{ timestamp: 1750000000, label_values: [{ label: "Comment", value: "hi" }, owner("poster")] }]);
+    const d = b.finish();
+    expect(d.likes).toEqual([{ user: "some.one", ts: 1750000000000 }]);
+    expect(d.saved[0].user).toBe("saver");
+    expect(d.viewed.videos[0].author).toBe("creator");
+    expect(d.comments[0]).toMatchObject({ text: "hi", owner: "poster" });
+  });
+  it("still counts a like when the owner is missing", () => {
+    const b = new ExportBuilder();
+    b.add("likedPosts", [{ timestamp: 1750000000, label_values: [{ label: "URL", value: "https://www.instagram.com/p/ABC/" }] }]);
+    const d = b.finish();
+    expect(d.likes).toHaveLength(1);
+    expect(computeStats(d).topLiked).toEqual([]);
+  });
+  it("reads advertisers and topics from vec lists", () => {
+    const b = new ExportBuilder();
+    b.add("advertisers", [{ label_values: [{ label: "Advertisers", vec: [{ value: "Acme" }, { value: "Beta" }] }] }]);
+    b.add("topics", { label_values: [{ label: "Topics", vec: [{ value: "Cricket" }] }] });
+    const d = b.finish();
+    expect(d.advertisers.map((a) => a.name)).toEqual(["Acme", "Beta"]);
+    expect(d.topics).toEqual(["Cricket"]);
+  });
+  it("matches media/ as well as content/", () => {
+    expect(matchPath("your_instagram_activity/media/posts_1.json")?.kind).toBe("ownPosts");
+    expect(matchPath("your_instagram_activity/media/stories.json")?.kind).toBe("ownStories");
+  });
+});

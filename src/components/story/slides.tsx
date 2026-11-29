@@ -101,11 +101,14 @@ function HeartBurst() {
     </div>
   );
 }
+/** Font size that keeps a big number on one line inside the slide, whatever its length. */
+export const fitHuge = (text: string) => `min(140px, ${Math.round(150 / Math.max(4, text.length))}cqw)`;
+
 function Likes({ stats: s, copy }: SlideCtx) {
   return (
     <>
       <div style={{ position: "relative" }}>
-        <div className="slide-huge">
+        <div className="slide-huge" style={{ fontSize: fitHuge(fmtNum(s.likes)) }}>
           <CountUp to={s.likes} />
         </div>
         <HeartBurst />
@@ -276,7 +279,7 @@ function Starter({ stats: s, copy }: SlideCtx) {
   const shift = (pct - 50) * 1.6;
   return (
     <>
-      <Title text={copy.starterTitle({ pct })} />
+      <Title text={copy.starterTitle({ pct: Math.round(pct) })} />
       <div style={{ position: "relative", height: 80, margin: "10px 0" }} aria-hidden>
         <div style={{ position: "absolute", left: 0, right: 0, top: 38, height: 6, borderRadius: 3, background: "repeating-linear-gradient(90deg, currentColor 0 8px, transparent 8px 12px)", opacity: 0.8 }} />
         <span style={{ position: "absolute", left: 0, top: 0, fontWeight: 700 }}>You</span>
@@ -302,7 +305,7 @@ function Clock({ stats: s, copy }: SlideCtx) {
       <div style={{ display: "grid", placeItems: "center" }}>
         <RadialClock hours={s.hours} size={250} />
       </div>
-      {s.nightPct >= 20 && <Sub text={copy.clockOwl({ pct: s.nightPct })} delay={1.6} />}
+      {s.nightPct >= 20 && <Sub text={copy.clockOwl({ pct: Math.round(s.nightPct) })} delay={1.6} />}
     </>
   );
 }
@@ -314,8 +317,8 @@ function Grid({ stats: s, copy }: SlideCtx) {
       <div className="slide-huge" style={{ fontSize: 64 }}>
         {s.heatYear}
       </div>
-      <Heatmap days={s.days} year={s.heatYear} busiest={s.busiest?.date} cell={11} />
-      {s.busiest && <Title text={copy.gridTitle({ date: fmtDate(new Date(s.busiest.date + "T12:00").getTime()), count: fmtNum(s.busiest.count) })} delay={1.4} />}
+      <Heatmap days={s.days} year={s.heatYear} busiest={s.busiestInYear?.date} cell={11} />
+      {s.busiestInYear && <Title text={copy.gridTitle({ date: fmtDate(new Date(s.busiestInYear.date + "T12:00").getTime()), count: fmtNum(s.busiestInYear.count) })} delay={1.4} />}
     </>
   );
 }
@@ -485,7 +488,7 @@ export function typeStats(c: SlideCtx, hide: boolean): { v: string; l: string }[
   switch (c.type) {
     case "midnight":
       return [
-        { v: s.nightPct + "%", l: "after midnight" },
+        { v: Math.round(s.nightPct) + "%", l: "after midnight" },
         { v: fmtHour(s.peakHour), l: "peak hour" },
         { v: fmtNum(s.messagesSent), l: "messages sent" },
       ];
@@ -504,12 +507,12 @@ export function typeStats(c: SlideCtx, hide: boolean): { v: string; l: string }[
     case "instant":
       return [
         { v: fmtDuration(s.overallYourMedian), l: "your reply" },
-        { v: s.startPct + "%", l: "chats you start" },
+        { v: Math.round(s.startPct) + "%", l: "chats you start" },
         { v: fmtNum(s.messagesSent), l: "messages sent" },
       ];
     case "mainCharacter":
       return [
-        { v: 100 - s.startPct + "%", l: "they text first" },
+        { v: 100 - Math.round(s.startPct) + "%", l: "they text first" },
         { v: fmtNum(c.view.followers.length), l: "followers" },
         { v: fmtNum(s.messagesTotal), l: "messages" },
       ];
@@ -652,7 +655,7 @@ export const ALL_SLIDES: (SlideDef & { has: (c: { stats: Stats; view: ExportData
         stats: [
           { v: fmtDuration(p.yourMedian), l: "my median" },
           { v: fmtDuration(p.theirMedian), l: "theirs" },
-          { v: c.stats.startPct + "%", l: "chats I start" },
+          { v: Math.round(c.stats.startPct) + "%", l: "chats I start" },
         ],
       };
     },
@@ -664,7 +667,7 @@ export const ALL_SLIDES: (SlideDef & { has: (c: { stats: Stats; view: ExportData
     render: (c) => <Starter {...c} />,
     card: (c) => {
       const pct = c.stats.startPct;
-      return { kicker: "Conversations I start", big: pct + "%", line: plain(pct >= 60 ? c.copy.starterFirst({}) : pct <= 40 ? c.copy.starterCome({}) : c.copy.starterFair({})), stats: baseStats(c) };
+      return { kicker: "Conversations I start", big: Math.round(pct) + "%", line: plain(pct >= 60 ? c.copy.starterFirst({}) : pct <= 40 ? c.copy.starterCome({}) : c.copy.starterFair({})), stats: baseStats(c) };
     },
   },
   {
@@ -672,18 +675,18 @@ export const ALL_SLIDES: (SlideDef & { has: (c: { stats: Stats; view: ExportData
     angle: 170,
     has: ({ stats }) => stats.hours.some((h) => h > 0),
     render: (c) => <Clock {...c} />,
-    card: (c) => ({ kicker: "I'm most active at", big: fmtHour(c.stats.peakHour), bigText: true, line: c.stats.nightPct >= 20 ? plain(c.copy.clockOwl({ pct: c.stats.nightPct })) : `${c.stats.nightPct}% of my activity is after midnight.`, stats: baseStats(c) }),
+    card: (c) => ({ kicker: "I'm most active at", big: fmtHour(c.stats.peakHour), bigText: true, line: c.stats.nightPct >= 20 ? plain(c.copy.clockOwl({ pct: Math.round(c.stats.nightPct) })) : `${Math.round(c.stats.nightPct)}% of my activity is after midnight.`, stats: baseStats(c) }),
   },
   {
     id: "grid",
     angle: 210,
-    has: ({ stats }) => !!stats.busiest,
+    has: ({ stats }) => !!stats.busiestInYear,
     render: (c) => <Grid {...c} />,
     card: (c) => ({
       kicker: `My busiest day in ${c.stats.heatYear}`,
-      big: fmtDate(new Date(c.stats.busiest!.date + "T12:00").getTime()),
+      big: fmtDate(new Date(c.stats.busiestInYear!.date + "T12:00").getTime()),
       bigText: true,
-      line: `${fmtNum(c.stats.busiest!.count)} actions in one day.`,
+      line: `${fmtNum(c.stats.busiestInYear!.count)} actions in one day.`,
       stats: baseStats(c),
     }),
   },

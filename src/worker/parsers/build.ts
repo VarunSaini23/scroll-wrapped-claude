@@ -1,7 +1,7 @@
 import { fixMetaText } from "../../lib/fixMetaText";
 import type { AuthorTs, DataGroup, ExportData, Search, UserTs } from "../../lib/types";
 import type { FileKind } from "../matchers";
-import { extractTs, extractUser, firstArray, smdValue, toMs } from "./common";
+import { extractTs, extractUser, firstArray, smdValue, toMs, vecValues } from "./common";
 import { addMessageFile, detectOwner, finaliseThreads, type RawThread } from "./messages";
 
 function userTsList(json: unknown, keys: string[]): UserTs[] {
@@ -10,6 +10,16 @@ function userTsList(json: unknown, keys: string[]): UserTs[] {
     const user = extractUser(item);
     const ts = extractTs(item);
     if (user) out.push({ user, ts: ts ?? 0 });
+  }
+  return out;
+}
+
+/** Likes and saves count even when the file doesn't say whose post it was (user is then ""). */
+function actionList(json: unknown, keys: string[]): UserTs[] {
+  const out: UserTs[] = [];
+  for (const item of firstArray(json, keys)) {
+    const ts = extractTs(item);
+    if (ts) out.push({ user: extractUser(item) ?? "", ts });
   }
   return out;
 }
@@ -75,10 +85,10 @@ export class ExportBuilder {
         break; // ignored by default
       case "likedPosts":
         this.seen.add("likes");
-        this.likes.push(...userTsList(json, ["likes_media_likes"]));
+        this.likes.push(...actionList(json, ["likes_media_likes"]));
         break;
       case "likedComments":
-        this.likedComments.push(...userTsList(json, ["likes_comment_likes"]));
+        this.likedComments.push(...actionList(json, ["likes_comment_likes"]));
         break;
       case "comments":
         this.seen.add("comments");
@@ -90,7 +100,7 @@ export class ExportBuilder {
         break;
       case "saved":
         this.seen.add("saved");
-        this.saved.push(...userTsList(json, ["saved_saved_media"]));
+        this.saved.push(...actionList(json, ["saved_saved_media"]));
         break;
       case "followers":
         this.seen.add("followers");
@@ -115,6 +125,7 @@ export class ExportBuilder {
           const v = typeof item === "string" ? fixMetaText(item) : smdValue(item, "Name") ?? (item?.value ? fixMetaText(item.value) : undefined);
           if (v && !this.topics.includes(v)) this.topics.push(v);
         }
+        for (const v of vecValues(json)) if (!this.topics.includes(v)) this.topics.push(v);
         break;
       case "advertisers":
         this.seen.add("advertisers");
@@ -126,6 +137,9 @@ export class ExportBuilder {
             remarketing: !!a.has_remarketing_custom_audience,
             storeVisit: !!a.has_in_person_store_visit,
           });
+        }
+        for (const name of vecValues(json)) {
+          if (!this.advertisers.some((a) => a.name === name)) this.advertisers.push({ name, uploadedList: false, remarketing: false, storeVisit: false });
         }
         break;
       case "adsViewed":

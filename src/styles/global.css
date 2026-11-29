@@ -326,6 +326,7 @@ h3,
   overflow: hidden;
 }
 .phone {
+  container-type: inline-size;
   position: absolute;
   inset: 0;
   overflow: hidden;
@@ -422,7 +423,7 @@ h3,
 .big-number {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(72px, 22vw, 132px);
+  font-size: clamp(48px, 22cqw, 132px);
   line-height: 0.95;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
@@ -904,6 +905,7 @@ h3,
   z-index: 10;
 }
 .slide-body {
+  container-type: inline-size;
   position: absolute;
   inset: 0;
   padding: calc(84px + var(--safe-top)) 26px calc(96px + var(--safe-bottom));
@@ -946,7 +948,7 @@ h3,
 .slide-huge {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(84px, 26vw, 140px);
+  font-size: clamp(56px, 34cqw, 140px);
   line-height: 0.9;
   letter-spacing: -0.05em;
   font-variant-numeric: tabular-nums;

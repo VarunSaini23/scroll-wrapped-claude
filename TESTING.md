@@ -105,3 +105,9 @@ Fixes made during testing:
 - A few 50–130 ms long tasks on slide mount at 4× slowdown (see above).
 - WebKit offline and folder-upload paths are only covered indirectly (see skips).
 - Not deployed. The release steps in plan §15 wait for the go-ahead.
+
+## Fixes on 30 November 2026 (macOS, installed Chrome)
+
+- 57 unit tests and 43 Chromium end-to-end tests pass (1 skipped by design). WebKit/Safari, real phones and a real Instagram export were not run in this round.
+- Big numbers fit the phone frame (checked at 360x640, 390x844, 1440x900, 1920x1080). Percentages are rounded. The year grid's busiest day is in the year shown.
+- The newer `label_values` layout (nested Owner, vec lists, `media/` folder) is read. Likes without an owner are still counted.

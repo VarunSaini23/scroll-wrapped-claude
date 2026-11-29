@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { useEffect, useMemo, useState } from "react";
 import { fmtDate, fmtDuration, fmtMonth, fmtNum, monthKey } from "../../lib/format";
-import { longestStreak, type PersonStats } from "../../lib/stats";
+import { busiestDay, longestStreak, type PersonStats } from "../../lib/stats";
 import type { DataGroup, Ts } from "../../lib/types";
 import { MissingCard, WhatWeFound } from "../../routes/Dashboard";
 import { useApp } from "../../state/store";
@@ -61,6 +61,7 @@ export function OverviewTab() {
   ];
   const yearsWithData = Array.from(new Set(Array.from(stats.days.keys()).map((k) => Number(k.slice(0, 4))))).sort();
   const hy = year ?? stats.heatYear;
+  const hyBusiest = busiestDay(new Map(Array.from(stats.days).filter(([k]) => Number(k.slice(0, 4)) === hy)));
   return (
     <div className="grid">
       <div className="span-12 tiles">
@@ -87,10 +88,10 @@ export function OverviewTab() {
             ))}
           </div>
         </div>
-        <Heatmap days={stats.days} year={hy} busiest={stats.busiest?.date} color="#FF3D8B" cell={11} />
-        {stats.busiest && (
+        <Heatmap days={stats.days} year={hy} busiest={hyBusiest?.date} color="#FF3D8B" cell={11} />
+        {hyBusiest && (
           <p className="muted" style={{ margin: "8px 0 0", fontSize: 14 }}>
-            Busiest day: <b>{fmtDate(new Date(stats.busiest.date + "T12:00").getTime())}</b>, {fmtNum(stats.busiest.count)} actions.
+            Busiest day: <b>{fmtDate(new Date(hyBusiest.date + "T12:00").getTime())}</b>, {fmtNum(hyBusiest.count)} actions.
           </p>
         )}
       </div>

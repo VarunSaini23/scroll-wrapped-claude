@@ -190,6 +190,8 @@ export interface Stats {
   days: Map<string, number>;
   busiest?: { date: string; count: number };
   heatYear: number;
+  /** Busiest day inside heatYear, so the year grid and its caption agree. */
+  busiestInYear?: { date: string; count: number };
   notBack: string[];
   fans: string[];
   topSearch?: { key: string; count: number };
@@ -231,6 +233,7 @@ export function computeStats(d: ExportData, now = Date.now()): Stats {
   const perYear = new Map<number, number>();
   for (const [k, c] of days) perYear.set(Number(k.slice(0, 4)), (perYear.get(Number(k.slice(0, 4))) ?? 0) + c);
   const heatYear = [...perYear].sort((a, b) => b[1] - a[1])[0]?.[0] ?? new Date(d.range.last).getFullYear();
+  const busiestInYear = busiestDay(new Map([...days].filter(([k]) => Number(k.slice(0, 4)) === heatYear)));
   const searchesFiltered = d.searches;
   const topSearch = topCounts(searchesFiltered, (s) => s.value, 1)[0];
   const created = d.accountCreated ?? d.range.first;
@@ -255,6 +258,7 @@ export function computeStats(d: ExportData, now = Date.now()): Stats {
     days,
     busiest,
     heatYear,
+    busiestInYear,
     notBack: gaps.notBack,
     fans: gaps.fans,
     topSearch,
